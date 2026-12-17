@@ -1,0 +1,5 @@
+MEDIADMIN CLINIC — OUTPATIENT BILLING & INTAKE PROCEDURE (SOP-2026)
+1. Patient Registration: Verify full name, age, contact number, email, and residential address.
+2. Appointment Scheduling: Confirm doctor availability to prevent overlapping time slots.
+3. Billing Workflow: Generate itemized bills on visit completion. Track Unpaid, Partial, and Paid statuses.
+4. Insurance Policy: Collect provider name and policy number. Never auto-approve insurance claims; all claims require manual verification by an authorized administrator.
